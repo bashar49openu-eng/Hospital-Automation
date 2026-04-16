@@ -33,3 +33,5 @@ def test_smoke_flow(hospital_page):
     expect(hospital_page.locator("#dataContainer")).to_contain_text("12345")
 
     time.sleep(10) 
+    dashboard_page_obj.click_logout()
+    time.sleep(3)
