@@ -16,3 +16,6 @@ class DashboardPage:
 
     def search_patient(self, patient_id):
         self.page.locator("#searchInput").fill(patient_id)
+
+    def click_logout(self):
+        self.page.locator("text=Logout").click()
